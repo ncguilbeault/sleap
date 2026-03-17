@@ -17,6 +17,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "build", "build", "{DEE5DD87
 		build\Project.csproj.props = build\Project.csproj.props
 	EndProjectSection
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bonsai.Sleap.Gpu", "src\Bonsai.Sleap.Gpu\Bonsai.Sleap.Gpu.csproj", "{8F9B205D-01B4-4B18-9DD6-9587A05EDFCC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -31,6 +33,10 @@ Global
 		{F7A288A7-0045-4302-82CA-44C5E78B6C6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F7A288A7-0045-4302-82CA-44C5E78B6C6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F7A288A7-0045-4302-82CA-44C5E78B6C6F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F9B205D-01B4-4B18-9DD6-9587A05EDFCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F9B205D-01B4-4B18-9DD6-9587A05EDFCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F9B205D-01B4-4B18-9DD6-9587A05EDFCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F9B205D-01B4-4B18-9DD6-9587A05EDFCC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
